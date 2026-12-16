@@ -1,0 +1,9 @@
+{
+  "name":"event-window",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22.22.0"},
+  "scripts":{"test":"node --test","start":"node demo.js"},
+  "dependencies":{"ai":"7.1.7","viem":"2.58.13","zod":"4.6.7","@js-temporal/polyfill":"0.5.1"}
+}
